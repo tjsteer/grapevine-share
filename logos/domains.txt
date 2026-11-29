@@ -2338,3 +2338,14 @@ SPAR|sparai.org
 # --- Added from Grapevine's queue
 Arq Foundation|arq.foundation
 AI & Democracy Foundation|ai-democracy.org
+# --- Added from Grapevine's queue
+International Programme on AI Evaluation (ValgrAI; administered by BERI)|ai-evaluation.org
+International Programme on AI Evaluation|ai-evaluation.org
+ai-evaluation.org|ai-evaluation.org
+ValgrAI|valgrai.eu
+BERI|existence.org
+Berkeley Existential Risk Initiative|existence.org
+AI Safety Collab / European Network for AI Safety (ENAIS)|enais.co
+European Network for AI Safety (ENAIS)|enais.co
+European Network for AI Safety|enais.co
+ENAIS|enais.co
