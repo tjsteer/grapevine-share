@@ -2360,3 +2360,9 @@ York and North Yorkshire Combined Authority|yorknorthyorks-ca.gov.uk
 
 # --- Added from Grapevine's queue
 Greater Manchester Combined Authority (GMCA)|greatermanchester-ca.gov.uk
+
+# --- Added from Grapevine's queue
+London Borough of Tower Hamlets|towerhamlets.gov.uk
+Tower Hamlets Council|towerhamlets.gov.uk
+The Navigation Fund|navigation.org
+Navigation Fund|navigation.org
