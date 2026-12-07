@@ -2368,3 +2368,13 @@ The Navigation Fund|navigation.org
 Navigation Fund|navigation.org
 # --- Added from Grapevine's queue
 Funding the Commons|fundingthecommons.io
+# --- Added from Grapevine's queue
+Centre for British AI Strategy (BritAI)|brit-ai.org
+Centre for British AI Strategy|brit-ai.org
+BritAI|brit-ai.org
+Northumbria University (CCAI CDT)|ccai-cdt.ac.uk
+Northumbria University|northumbria.ac.uk
+CCAI CDT|ccai-cdt.ac.uk
+Forum Global (Forum Europe)|forum-europe.com
+Forum Global|forum-europe.com
+Forum Europe|forum-europe.com
