@@ -2380,3 +2380,6 @@ Forum Global|forum-europe.com
 Forum Europe|forum-europe.com
 # --- Added from Grapevine's queue
 Transformer|transformernews.ai
+# --- Added from Grapevine's queue
+Cambridge Digital Minds|digitalminds.cam
+Mother Jones|motherjones.com
