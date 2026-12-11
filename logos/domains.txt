@@ -2383,3 +2383,5 @@ Transformer|transformernews.ai
 # --- Added from Grapevine's queue
 Cambridge Digital Minds|digitalminds.cam
 Mother Jones|motherjones.com
+# --- Added from Grapevine's queue
+GMCA|greatermanchester-ca.gov.uk
