@@ -2385,3 +2385,8 @@ Cambridge Digital Minds|digitalminds.cam
 Mother Jones|motherjones.com
 # --- Added from Grapevine's queue
 GMCA|greatermanchester-ca.gov.uk
+# --- Added from Grapevine's queue
+Global Development Incubator (GDI)|globaldevincubator.org
+Global Development Incubator|globaldevincubator.org
+Roots of Progress Institute|rootsofprogress.org
+Roots of Progress|rootsofprogress.org
