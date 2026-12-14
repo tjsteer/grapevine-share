@@ -2390,3 +2390,5 @@ Global Development Incubator (GDI)|globaldevincubator.org
 Global Development Incubator|globaldevincubator.org
 Roots of Progress Institute|rootsofprogress.org
 Roots of Progress|rootsofprogress.org
+# --- Added from Grapevine's queue
+Palladium Magazine|palladiummag.com
