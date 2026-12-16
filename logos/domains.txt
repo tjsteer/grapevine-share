@@ -2395,3 +2395,7 @@ Palladium Magazine|palladiummag.com
 # --- Added from Grapevine's queue
 The Fence|the-fence.com
 The Orwell Foundation|orwellfoundation.com
+# --- Added from Grapevine's queue
+Center for Financial Inclusion (CFI, at Accion)|centerforfinancialinclusion.org
+Center for Financial Inclusion|centerforfinancialinclusion.org
+Accion|accion.org
