@@ -2409,3 +2409,9 @@ Office of Melanie Ward MP (Cowdenbeath and Kirkcaldy)|parliament.uk
 Office of Melanie Ward MP|parliament.uk
 # --- Added from Grapevine's queue
 Liberal Currents|liberalcurrents.com
+# --- Added from Grapevine's queue
+North East Mayoral Strategic Authority (Office of Mayor Kim McGuinness)|northeast-ca.gov.uk
+North East Mayoral Strategic Authority|northeast-ca.gov.uk
+Office of Mayor Kim McGuinness|northeast-ca.gov.uk
+The Political Quarterly|politicalquarterly.org.uk
+Political Quarterly|politicalquarterly.org.uk
