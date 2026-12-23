@@ -2415,3 +2415,14 @@ North East Mayoral Strategic Authority|northeast-ca.gov.uk
 Office of Mayor Kim McGuinness|northeast-ca.gov.uk
 The Political Quarterly|politicalquarterly.org.uk
 Political Quarterly|politicalquarterly.org.uk
+# --- Added from Grapevine's queue
+Quorum|aihorizonsforum.org
+AUGUR|augur-6fc.pages.dev
+Future Impact Group (FIG)|futureimpact.group
+Future Impact Group|futureimpact.group
+The Yale Review|yalereview.org
+Yale Review|yalereview.org
+The Long Now Foundation|longnow.org
+Long Now Foundation|longnow.org
+Office of Alan Strickland MP (Newton Aycliffe and Spennymoor)|parliament.uk
+Office of Alan Strickland MP|parliament.uk
