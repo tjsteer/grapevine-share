@@ -2430,3 +2430,5 @@ Office of Alan Strickland MP|parliament.uk
 New_ Public (NewPublic.org)|newpublic.org
 New_ Public|newpublic.org
 Diffusion|diffusion.au
+# --- Added from Grapevine's queue
+New Socialist|newsocialist.org.uk
