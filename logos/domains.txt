@@ -2432,3 +2432,8 @@ New_ Public|newpublic.org
 Diffusion|diffusion.au
 # --- Added from Grapevine's queue
 New Socialist|newsocialist.org.uk
+# --- Added from Grapevine's queue
+SAIGE (Safe AI Germany)|safeaigermany.org
+SAIGE|safeaigermany.org
+Safe AI Germany|safeaigermany.org
+World Politics Review|worldpoliticsreview.com
