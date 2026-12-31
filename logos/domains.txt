@@ -2437,3 +2437,12 @@ SAIGE (Safe AI Germany)|safeaigermany.org
 SAIGE|safeaigermany.org
 Safe AI Germany|safeaigermany.org
 World Politics Review|worldpoliticsreview.com
+# --- Added from Grapevine's queue
+UK Dynamism Fund (anchor funder XTX Markets; incubated by Renaissance Philanthropy)|ukdynamism.fund
+UK Dynamism Fund|ukdynamism.fund
+XTX Markets|xtxmarkets.com
+University of Cambridge (ai@cam, with the Bennett School of Public Policy)|cam.ac.uk
+ai@cam|ai.cam.ac.uk
+Bennett School of Public Policy|bennettinstitute.cam.ac.uk
+London Borough of Lambeth|lambeth.gov.uk
+AI Policy Bulletin|aipolicybulletin.org
