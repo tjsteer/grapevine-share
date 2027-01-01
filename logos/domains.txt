@@ -2446,3 +2446,9 @@ ai@cam|ai.cam.ac.uk
 Bennett School of Public Policy|bennettinstitute.cam.ac.uk
 London Borough of Lambeth|lambeth.gov.uk
 AI Policy Bulletin|aipolicybulletin.org
+# --- Added from Grapevine's queue
+Arcadia Impact|arcadiaimpact.org
+Institute for Security and Technology (IST)|securityandtechnology.org
+Institute for Security and Technology|securityandtechnology.org
+IST|securityandtechnology.org
+Democratic Intelligence|democraticintelligence.org
